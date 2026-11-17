@@ -4,7 +4,7 @@ Welcome to the repository for my personal website and portfolio! This site is ho
 
 ## 🌐 Live Site
 
-You can view the live website here: **[https://akash-sarkar-2001.github.io](https://akash-sarkar-2001.github.io)**
+You can view the live website here: **[https://akash-sarkar.me](https://akash-sarkar.me)**
 
 ## 🛠️ Tech Stack
 
