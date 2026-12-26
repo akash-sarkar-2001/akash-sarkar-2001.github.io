@@ -1,37 +1,55 @@
-# Akash Sarkar's Personal Website
+# akash-sarkar.me
 
-Welcome to the repository for my personal website and portfolio! This site is hosted using [GitHub Pages](https://pages.github.com/) and serves as a central hub for my projects, resume, and contact information.
+Portfolio of **Akash Sarkar**, Cybersecurity & Zero Trust Engineer.
 
-## 🌐 Live Site
+**[Visit the site →](https://akash-sarkar.me)**
 
-You can view the live website here: **[https://akash-sarkar.me](https://akash-sarkar.me)**
+A security portfolio should practise what it preaches: keep the attack surface small. This one is plain HTML, CSS and JavaScript, with no framework, no build step and no backend.
 
-## 🛠️ Tech Stack
+## Attack surface
 
-This website is built entirely with core front-end web technologies:
-- **HTML5** (62.9%) - For the structure and content of the site.
-- **CSS3** (27.8%) - For styling, layout, and responsive design.
-- **JavaScript** (9.3%) - For interactive elements and dynamic behavior.
+| Area | Status |
+| --- | --- |
+| Server-side code | None |
+| Package dependencies | None |
+| Cookies and analytics | None |
+| Browser storage | Theme preference only |
+| Third-party requests | Google Fonts |
 
-## 🚀 Getting Started
+## Design
 
-Since this is a static website, you don't need any complex build tools or servers to run it locally.
+An editorial, Swiss-grid layout: 1px rules, generous space and one accent colour. No boot screens, no matrix rain, no skill percentages.
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/akash-sarkar-2001/akash-sarkar-2001.github.io.git
-   ```
-2. **Navigate to the directory:**
-   ```bash
-   cd akash-sarkar-2001.github.io
-   ```
-3. **Open the site:**
-   Simply open the `index.html` file in your preferred web browser, or use a tool like [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) in VS Code for live reloading.
+- Dark and light themes
+- Responsive layout with a mobile menu
+- Scroll-aware navigation
+- Keyboard focus styles and reduced-motion support
 
-## 🤝 Contributing
+## Structure
 
-This is my personal portfolio, so direct contributions aren't expected. However, if you spot a bug, a typo, or have a suggestion for improvement, feel free to open an issue or submit a pull request!
+```text
+.
+├── index.html
+└── assets/
+    ├── Akash_Sarkar_Resume.pdf
+    ├── css/styles.css
+    └── js/script.js
+```
 
-## 📝 License
+## Run locally
 
-This project is open-source and available under the [MIT License](LICENSE).
+```bash
+git clone https://github.com/akash-sarkar-2001/akash-sarkar-2001.github.io.git
+cd akash-sarkar-2001.github.io
+python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000`.
+
+## Found a bug?
+
+Typos, layout glitches and suggestions are welcome as [issues](https://github.com/akash-sarkar-2001/akash-sarkar-2001.github.io/issues). For a security concern, please [email me](mailto:i.am.akash.sarkar.2001@gmail.com) instead of opening a public issue.
+
+## License
+
+[MIT](LICENSE)
